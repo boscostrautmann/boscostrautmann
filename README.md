@@ -55,13 +55,6 @@
 
 <div align="center">
 
-### 📊 Statistiques GitHub
-
-![Bosco's GitHub Stats](https://github-readme-stats.vercel.app/api?username=boscostrautmann&show_icons=true&theme=dark&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=boscostrautmann&layout=compact&theme=dark&hide_border=true)
-
----
-
 *Créé par Bosco Strautmann — Accessible via [bstrautmann.com](https://bstrautmann.com)*
 
 </div>
