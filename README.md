@@ -5,7 +5,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Website-bstrautmann.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bstrautmann.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Bosco_Strautmann-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/boscostrautmann)
-[![CV](https://img.shields.io/badge/Curriculum-Télécharger_Mon_CV-007ACC?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://bstrautmann.com)
+[![CV](https://img.shields.io/badge/Curriculum-Télécharger_Mon_CV-007ACC?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://bstrautmann.com/CV-Bosco-Strautmann.pdf)
 
 *Passionné par l'administration système, l'optimisation d'infrastructures et la création d'expériences web légères et ultra-performantes.*
 
